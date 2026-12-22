@@ -3,346 +3,292 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>廖小榕 · 个人作品集</title>
-<meta name="description" content="廖小榕的个人作品集：短视频制作、账号运营、海报设计、摄影与营销宣传。">
-<meta property="og:title" content="廖小榕 · 个人作品集">
-<meta property="og:description" content="短视频制作 · 账号运营 · 海报设计 · 摄影 · 营销宣传">
+<title>廖小榕 · 个人主页</title>
+<meta name="description" content="廖小榕：中国海洋大学新闻学本科，短视频制作、账号运营、海报设计。曾在人民网、淄川区融媒体中心实习，担任中国海洋大学新闻中心微信组负责人。">
+<meta property="og:title" content="廖小榕 · 个人主页">
+<meta property="og:description" content="新闻学本科 · 短视频 / 账号运营 / 海报设计">
 <meta property="og:image" content="assets/poster-shudu-01.jpg">
-<meta name="theme-color" content="#F7F5F1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A4344B'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%23F7F5F1' font-family='PingFang SC,Microsoft YaHei,sans-serif' font-weight='600'%3E廖%3C/text%3E%3C/svg%3E">
-<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<meta name="theme-color" content="#F6F4EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23B8272D'/%3E%3Ctext x='32' y='46' font-size='36' text-anchor='middle' fill='%23F6F4EF' font-family='Songti SC,SimSun,serif'%3E廖%3C/text%3E%3C/svg%3E">
 <style>
-/* ============================================================
-   设计变量
-   ============================================================ */
+/* ---------- 字体（自带文件，不依赖外部 CDN） ---------- */
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/NotoSerifSC-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/InstrumentSerif-Regular.woff2") format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url("assets/fonts/InstrumentSerif-Italic.woff2") format("woff2")}
+
+/* ---------- 设计变量 ---------- */
 :root{
-  --paper:#F7F5F1;
-  --paper-2:#EFECE6;
-  --ink:#161616;
-  --ink-2:#3F3D3A;
-  --ink-3:#8A867F;
-  --line:#DCD7CE;
-  --accent:#A4344B;
-  --radius:6px;
-  --max:1120px;
-  --nav-h:60px;
+  --paper:#F6F4EF;
+  --paper-2:#ECE8DF;
+  --ink:#16130F;
+  --ink-2:#4A453D;
+  --ink-3:#8A847A;
+  --line:#DAD5CB;
+  --accent:#B8272D;
+  --side:280px;
+  --gutter:80px;
+  --topbar:0px;
+  --serif:"Noto Serif SC","Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;
+  --num:"Instrument Serif","Noto Serif SC","Songti SC","Georgia",serif;
   --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans CJK SC","Microsoft YaHei","Segoe UI",sans-serif;
   --mono:ui-monospace,"SF Mono","Cascadia Mono","Segoe UI Mono",Menlo,Consolas,"PingFang SC","Microsoft YaHei",monospace;
-  --num:"Segoe UI","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px);-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
   margin:0;background:var(--paper);color:var(--ink-2);
-  font-family:var(--sans);font-size:16.5px;line-height:1.85;
+  font-family:var(--sans);font-size:16px;line-height:1.75;
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
 ::selection{background:var(--accent);color:#fff}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
-.mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.serif{font-family:var(--serif);font-weight:600;color:var(--ink)}
+.num{font-family:var(--num);font-weight:400;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
+.alink{color:var(--ink);font-weight:500;border-bottom:1px solid var(--ink);transition:color .25s,border-color .25s}
+.alink:hover{color:var(--accent);border-color:var(--accent)}
+.alink.quiet{color:var(--ink-3);border-color:transparent;font-weight:400}
+.alink.quiet:hover{color:var(--ink);border-color:var(--ink)}
 
-/* ============================================================
-   导航
-   ============================================================ */
-.nav{
-  position:fixed;inset:0 0 auto 0;height:var(--nav-h);z-index:50;
-  background:rgba(247,245,241,.86);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
-  border-bottom:1px solid transparent;transition:border-color .3s;
-}
-.nav.is-scrolled{border-color:var(--line)}
-.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:baseline;gap:10px;color:var(--ink);font-weight:600;font-size:17px;letter-spacing:.02em;white-space:nowrap}
-.brand .mono{letter-spacing:.12em}
-.nav-links{display:flex;gap:30px;font-size:14px;color:var(--ink-3);overflow-x:auto;scrollbar-width:none;white-space:nowrap}
-.nav-links::-webkit-scrollbar{display:none}
-.nav-links a{position:relative;padding:6px 0;transition:color .25s}
-.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a.is-active{color:var(--ink)}
-.nav-links a.is-active::after{transform:scaleX(1)}
-.nav-cta{flex:none;display:inline-flex;align-items:center;height:34px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;color:var(--ink);background:rgba(255,255,255,.5);transition:background .25s,color .25s,border-color .25s}
-.nav-cta:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.mobile-nav{display:none}
+/* ---------- 桌面端左侧目录 ---------- */
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);z-index:40;display:flex;flex-direction:column;gap:40px;padding:56px 36px 40px;border-right:1px solid var(--line);background:var(--paper)}
+.side .brand{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.2;color:var(--ink)}
+.side .brand-en{margin-top:8px;font-family:var(--mono);font-size:11px;line-height:18px;letter-spacing:.14em;color:var(--ink-3);text-transform:uppercase;white-space:pre-line}
+.side nav{display:flex;flex-direction:column}
+.side nav a{display:flex;align-items:center;gap:14px;padding:9px 0;color:var(--ink-2);transition:color .25s}
+.side nav a i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--ink-3);width:16px;flex:none;transition:color .25s}
+.side nav a:hover{color:var(--ink)}
+.side nav a.is-active{color:var(--ink);font-weight:600}
+.side nav a.is-active i{color:var(--accent)}
+.side .spacer{flex:1}
+.side .side-contact{display:flex;flex-direction:column;gap:6px}
+.side .side-contact a{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--ink-2);transition:color .25s}
+.side .side-contact a:hover{color:var(--accent)}
 
-/* ============================================================
-   首屏
-   ============================================================ */
-.hero{padding:calc(var(--nav-h) + 72px) 0 72px;min-height:92vh;display:flex;align-items:center}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;width:100%}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0 0 28px}
-.eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
-.hero h1{margin:0;font-size:clamp(46px,7vw,78px);line-height:1.05;font-weight:600;color:var(--ink);letter-spacing:.01em}
-.hero .role{margin:22px 0 0;font-size:clamp(19px,2.2vw,24px);font-weight:300;color:var(--ink);line-height:1.6}
-.hero .role i{font-style:normal;color:var(--ink-3);margin:0 .55em;font-weight:300}
-.hero .lead{margin:24px 0 0;max-width:36em;color:var(--ink-2)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
-.btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 24px;border-radius:999px;font-size:15px;transition:transform .3s var(--ease),background .25s,color .25s,border-color .25s}
-.btn:active{transform:scale(.97)}
-.btn-primary{background:var(--ink);color:var(--paper)}
-.btn-primary:hover{background:var(--accent)}
-.btn-ghost{border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.4)}
-.btn-ghost:hover{border-color:var(--ink);background:#fff}
-.btn .arrow{transition:transform .3s var(--ease)}
-.btn:hover .arrow{transform:translateY(2px)}
-.btn:hover .arrow-up{transform:translate(2px,-2px)}
+/* ---------- 手机 / 平板顶栏 ---------- */
+.topbar{display:none}
 
-.hero-visual{position:relative;margin:0;width:100%;max-width:440px;justify-self:end}
-.hero-visual .stack{position:relative;aspect-ratio:1/1.414;width:100%}
-.hero-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:var(--radius);box-shadow:0 30px 60px -30px rgba(22,22,22,.35),0 2px 6px rgba(22,22,22,.06)}
-.hero-visual .back{transform:rotate(-4deg) translate(-7%,3%);opacity:.92;box-shadow:0 18px 40px -24px rgba(22,22,22,.3)}
-.hero-visual .front{transform:rotate(1.5deg)}
-.hero-visual figcaption{position:relative;margin:30px 0 0;color:var(--ink-3);white-space:nowrap}
+/* ---------- 主栏 ---------- */
+main{margin-left:var(--side);padding:72px var(--gutter) 0;max-width:calc(var(--side) + 1160px)}
+section{scroll-margin-top:24px}
 
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:96px}
-.stats > div{padding:30px 24px 6px 0;border-right:1px solid var(--line)}
-.stats > div:last-child{border-right:0}
-.stats > div + div{padding-left:24px}
-.stats b{display:block;font-family:var(--num);font-weight:200;font-size:clamp(30px,3.4vw,44px);line-height:1.1;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.stats span{display:block;margin-top:8px;font-size:13.5px;color:var(--ink-3)}
+/* 区块标题 */
+.sec-head{display:grid;grid-template-columns:auto auto 1fr auto;align-items:baseline;gap:20px;padding:18px 0 32px;border-top:1px solid var(--ink);margin:0 0 8px}
+.sec-head .idx{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--accent)}
+.sec-head h2{margin:0;font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.2;color:var(--ink)}
+.sec-head .en{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--ink-3);text-transform:uppercase}
 
-/* ============================================================
-   区块通用
-   ============================================================ */
-section{padding:120px 0 0;scroll-margin-top:var(--nav-h)}
-.sec-head{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:20px;padding-top:22px;border-top:1px solid var(--ink);margin-bottom:56px}
-.sec-head .idx{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--accent)}
-.sec-head h2{margin:0;font-size:clamp(26px,3vw,34px);font-weight:600;color:var(--ink);line-height:1.2}
-.sec-head .en{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
-.sec-intro{max-width:40em;margin:-28px 0 48px;color:var(--ink-2)}
-
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s var(--ease);transition-delay:calc(var(--i,0)*70ms)}
+/* 进场动效 */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s var(--ease)}
 .reveal.in{opacity:1;transform:none}
 
-/* ============================================================
-   经历
-   ============================================================ */
-.xp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px 48px;padding:34px 0;border-top:1px solid var(--line)}
-.xp:first-of-type{border-top:0;padding-top:0}
-.xp:last-of-type{padding-bottom:0}
-.xp h3{margin:0 0 6px;font-size:20px;font-weight:600;color:var(--ink);line-height:1.4}
-.xp .where{color:var(--ink);font-size:15px}
-.xp .when{margin-top:6px;font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--ink-3)}
-.xp p{margin:0}
-.xp p + p{margin-top:10px}
-.xp .hl{color:var(--ink);font-weight:500}
+/* ---------- 首屏 ---------- */
+.hero{display:flex;flex-direction:column;gap:28px;padding-bottom:56px}
+.eyebrow{margin:0;font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--accent)}
+.hero h1{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(64px,9vw,120px);line-height:1.1;letter-spacing:-.02em;color:var(--ink)}
+.lead{margin:0;max-width:40em;font-size:19px;line-height:34px;color:var(--ink-2)}
+.hero-links{display:flex;flex-wrap:wrap;gap:28px;font-size:15px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-top:16px}
+.strip button{position:relative;aspect-ratio:232/328;overflow:hidden;background:var(--paper-2);cursor:zoom-in}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s}
+.strip button:hover img{transform:scale(1.04)}
+.strip figcaption{position:absolute;left:12px;bottom:12px;margin:0;padding:3px 8px;background:rgba(22,19,15,.72);color:#F6F4EF;font-family:var(--mono);font-size:11px;letter-spacing:.04em;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s var(--ease)}
+.strip button:hover figcaption{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px}
+.stats > div{padding-right:24px}
+.stats .num{font-size:52px;line-height:1.05}
+.stats span{display:block;margin-top:6px;font-size:13px;color:var(--ink-3)}
 
-/* ============================================================
-   作品块：图文左右
-   ============================================================ */
-.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-bottom:88px}
-.work:last-child{margin-bottom:0}
-.work.flip .work-media{order:-1}
-.work-tag{margin:0 0 12px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
-.work h3{margin:0 0 16px;font-size:clamp(22px,2.4vw,28px);font-weight:600;color:var(--ink);line-height:1.35}
-.work p{margin:0;max-width:34em}
-.work p + p{margin-top:12px}
-.facts{display:flex;margin:32px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
-.facts li{padding:18px 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
-.facts li:last-child{border-right:0;margin-right:0;padding-right:0}
-.facts b{display:block;font-family:var(--num);font-weight:200;font-size:36px;line-height:1.1;color:var(--ink);letter-spacing:-.02em}
-.facts span{display:block;margin-top:6px;font-size:13px;color:var(--ink-3)}
-.work-media{display:flex;justify-content:center}
-.phone{margin:0;width:min(100%,250px);background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:0 24px 50px -28px rgba(22,22,22,.35)}
-.phone img{border-radius:11px}
-.account-head{width:min(100%,460px);margin:0}
-.account-head img{width:100%;height:auto}
+/* ---------- 经历 ---------- */
+.group{margin-bottom:40px}
+.group-label{margin:0 0 6px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--ink-3)}
+.xp{display:grid;grid-template-columns:1px 140px minmax(0,1fr);column-gap:40px;padding:26px 0 28px}
+.xp .rule{grid-column:1;grid-row:1;background:var(--line)}
+.xp .when{grid-column:2;grid-row:1;padding-top:5px;font-family:var(--mono);font-size:12px;line-height:20px;letter-spacing:.02em;color:var(--ink-2);white-space:nowrap}
+.xp .body{grid-column:3;grid-row:1;display:flex;flex-direction:column;gap:10px}
+.xp .title{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.xp .title h3{margin:0;font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.35;color:var(--ink)}
+.xp .title .role{font-size:14px;color:var(--ink-3)}
+.xp p{margin:0;font-size:15px;line-height:1.8}
+.xp p b{font-weight:600;color:var(--ink)}
+.xp .more{align-self:flex-start;margin-top:4px;font-size:13px;font-weight:500;color:var(--accent)}
+.xp .more .ar{display:inline-block;margin-left:4px;transition:transform .3s var(--ease)}
+.xp .more:hover .ar{transform:translate(3px,-3px)}
+.group .xp:last-child{padding-bottom:12px}
 
-/* 视频链接卡片 */
-.video-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0 0 96px}
-.video-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .25s}
-.video-card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(22,22,22,.35);border-color:#c9c3b8}
+/* ---------- 作品：图文行 ---------- */
+.work{display:grid;grid-template-columns:360px minmax(0,1fr);gap:48px;align-items:start;padding:20px 0 44px}
+.work + .work{border-top:1px solid var(--line)}
+.work .tag{margin:0 0 16px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--accent)}
+.work h3{margin:0 0 14px;font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.45;color:var(--ink)}
+.work p{margin:0;font-size:15px;line-height:1.8}
+.mini-stats{display:flex;margin-top:22px}
+.mini-stats > div{padding-right:28px}
+.mini-stats .num{font-size:46px;line-height:1.05}
+.mini-stats span{display:block;margin-top:4px;font-size:12px;color:var(--ink-3)}
+.media{display:grid;grid-template-columns:230px minmax(0,1fr);gap:14px;align-items:start}
+.media.one{grid-template-columns:minmax(0,1fr)}
+.media.one .tall{max-width:340px;justify-self:end}
+.shot{margin:0;background:#fff;border:1px solid var(--line)}
+.shot img{width:100%;height:auto}
+.shot.tall img{max-height:560px;object-fit:cover;object-position:top}
+
+/* 视频卡片 */
+.video-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0 0 72px}
+.video-card{display:flex;flex-direction:column;border:1px solid var(--line);background:#fff;transition:border-color .25s}
+.video-card:hover{border-color:var(--ink)}
 .video-card .thumb{position:relative;aspect-ratio:1/1;overflow:hidden;background:#111}
-.video-card .thumb img{position:absolute;top:0;left:0;height:100%;width:auto;max-width:none;transform:scaleX(.833);transform-origin:top left}
+.video-card .thumb img{position:absolute;top:0;left:0;height:100%;width:auto;max-width:none;transform:scaleX(.84);transform-origin:left top}
 .video-card .body{display:flex;flex-direction:column;gap:4px;padding:12px 12px 12px;flex:1}
-.video-card .ep{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--accent)}
+.video-card .ep{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--accent)}
 .video-card .ti{font-size:13.5px;line-height:1.55;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .video-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-size:12px;color:var(--ink-3)}
-.video-card .foot .likes{display:inline-flex;align-items:center;gap:4px}
-.video-card .foot .go{color:var(--ink-3);transition:transform .3s var(--ease),color .25s}
-.video-card:hover .foot .go{color:var(--accent);transform:translate(2px,-2px)}
+.video-card .go{transition:transform .3s var(--ease),color .25s}
+.video-card:hover .go{color:var(--accent);transform:translate(2px,-2px)}
 
-/* ============================================================
-   账号运营
-   ============================================================ */
-.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(255,255,255,.45)}
-.metrics > div{padding:30px 28px 26px;border-right:1px solid var(--line)}
+/* ---------- 账号运营 ---------- */
+.badge{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 24px;font-size:15px;color:var(--ink)}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:28px}
+.metrics > div{padding:24px 24px 22px 0;border-right:1px solid var(--line)}
 .metrics > div:last-child{border-right:0}
-.metrics .k{display:block;margin-bottom:10px;font-size:13px;color:var(--ink-3)}
-.metrics .v{display:block;font-family:var(--num);font-weight:200;font-size:clamp(30px,3.4vw,42px);line-height:1.1;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.metrics .v small{font-size:.5em;margin-left:2px;color:var(--ink-2);font-weight:300}
-.metrics .s{display:block;margin-top:10px;font-size:13px;color:var(--ink-3)}
-.badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 36px;padding:9px 16px 9px 12px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:14px}
-.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#E7B04A}
-
-.account-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:20px;align-items:stretch}
-.card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
-.card img{width:100%;height:100%;object-fit:cover;object-position:top}
-.account-grid .tall img{max-height:600px}
-.account-grid .stack{display:grid;grid-template-rows:1fr 1fr;gap:20px}
-.account-grid .stack .card{display:flex;align-items:center}
-.account-grid .stack img{height:auto}
-
+.metrics .num{font-size:44px;line-height:1.05}
+.metrics .num small{font-size:.5em;margin-left:3px;font-family:var(--sans);color:var(--ink-2)}
+.metrics span{display:block;margin-top:8px;font-size:13px;color:var(--ink-3)}
+.account-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:14px;align-items:stretch;margin-bottom:40px}
+.account-grid figure{margin:0}
+.account-grid .stack{display:grid;grid-template-rows:1fr 1fr;gap:14px}
 .push-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.push-grid .card{margin:0}
-.push-grid img{width:100%;height:auto;display:block;transform:scale(1.03)}
+.push-grid figure{margin:0;overflow:hidden;border:1px solid var(--line);background:#fff}
+.push-grid img{width:100%;height:auto;display:block}
 .push-grid .wide{grid-column:1/-1}
-.push-grid .wide img{max-height:240px;object-fit:cover;object-position:top}
+.push-grid .wide img{max-height:260px;object-fit:cover;object-position:top}
 
-/* ============================================================
-   画廊（海报 / 摄影）
-   ============================================================ */
-.sub{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin:0 0 24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.sub h3{margin:0;font-size:19px;font-weight:600;color:var(--ink)}
-.sub p{margin:0;font-size:14px;color:var(--ink-3)}
-.sub-block + .sub-block{margin-top:72px}
-.gallery{display:grid;gap:18px}
+/* ---------- 画廊 ---------- */
+.sub{margin:0 0 6px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:var(--ink-3)}
+.sub-note{margin:0 0 22px;font-size:15px;color:var(--ink-2)}
+.sub-block{padding:16px 0 44px}
+.gallery{display:grid;gap:14px}
 .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.gallery figure{margin:0;position:relative}
-.gallery button{display:block;width:100%;padding:0;border-radius:var(--radius);overflow:hidden;background:var(--paper-2);cursor:zoom-in}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s}
-.gallery button:hover img{transform:scale(1.035)}
-.gallery.ratio-poster button{aspect-ratio:1/1.414}
-.gallery.ratio-photo button{aspect-ratio:4/3}
-.gallery figcaption{margin-top:10px;font-size:12.5px;color:var(--ink-3);display:flex;justify-content:space-between;gap:8px}
-.stat-tile{aspect-ratio:1/1.414;border-radius:var(--radius);background:var(--paper-2);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;padding:20px}
-.stat-tile b{font-size:56px;line-height:1;color:var(--ink)}
-.stat-tile span{font-size:13px;line-height:1.6;color:var(--ink-3)}
+.gallery figure{margin:0}
+.gallery button{display:block;width:100%;padding:0;overflow:hidden;background:var(--paper-2);cursor:zoom-in}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gallery button:hover img{transform:scale(1.04)}
+.ratio-poster button{aspect-ratio:232/328}
+.ratio-photo button{aspect-ratio:4/3}
 
-/* ============================================================
-   营销宣传
-   ============================================================ */
-.awards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.award{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
-.award:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(22,22,22,.35)}
-.award img{width:100%;aspect-ratio:2/1;object-fit:cover}
-.award .body{padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px}
-.award .lv{display:inline-flex;align-self:flex-start;padding:3px 10px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:12px;letter-spacing:.06em}
-.award .lv.prov{background:var(--paper-2);color:var(--ink)}
-.award h3{margin:4px 0 0;font-size:19px;font-weight:600;color:var(--ink);line-height:1.4}
-.award p{margin:0;font-size:14.5px;color:var(--ink-3)}
-.award .lk{margin-top:auto;padding-top:14px;font-size:14px;color:var(--ink);display:inline-flex;gap:6px;align-items:center}
-.award .lk .go{color:var(--ink-3);transition:transform .3s var(--ease),color .25s}
-.award:hover .lk .go{color:var(--accent);transform:translate(2px,-2px)}
+/* ---------- 项目与荣誉 ---------- */
+.table{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);transition:background .25s}
+.row:hover{background:rgba(22,19,15,.025)}
+.row .cat{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--ink-3)}
+.row .what{color:var(--ink);font-size:15.5px}
+.row .what small{display:block;color:var(--ink-3);font-size:13px}
+.row .res{font-size:14px;color:var(--ink);white-space:nowrap}
+.row .res .lv{display:inline-block;margin-right:8px;padding:2px 8px;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:11px;letter-spacing:.06em}
+.row .res .lv.prov{background:var(--paper-2);color:var(--ink)}
+.row .res a{border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
+.row .res a:hover{color:var(--accent);border-color:var(--accent)}
 
-/* ============================================================
-   页脚
-   ============================================================ */
-.footer{margin-top:140px;background:var(--ink);color:#B9B5AE}
-.footer .wrap{padding-top:96px;padding-bottom:40px}
-.footer-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:end;padding-bottom:64px;border-bottom:1px solid rgba(255,255,255,.1)}
-.footer h2{margin:0 0 14px;font-size:clamp(34px,5vw,56px);font-weight:600;line-height:1.15;color:#F7F5F1;letter-spacing:.01em}
-.footer .say{margin:0;max-width:30em}
-.contact{display:flex;flex-direction:column;gap:2px;justify-self:end;min-width:280px}
-.contact a,.contact .item{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#F7F5F1;font-size:16px;transition:padding .3s var(--ease),color .25s}
-.contact a:hover{color:#fff;padding-left:6px}
-.contact .k{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:#7F7B75;text-transform:uppercase}
-.contact .item .v{color:#B9B5AE}
-.footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:24px;font-size:13px;color:#7F7B75}
-.footer-bottom a:hover{color:#F7F5F1}
-.avatar{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.14);margin-bottom:22px}
-.to-top{display:inline-flex;align-items:center;gap:8px;color:#B9B5AE}
-.to-top:hover{color:#fff}
+/* ---------- 联系区 ---------- */
+.contact{margin:72px calc(var(--gutter) * -1) 0;background:var(--ink);color:#B9B3A8;padding:64px var(--gutter) 40px}
+.contact .k{margin:0 0 22px;font-family:var(--mono);font-size:12px;letter-spacing:.16em;color:#8F887C}
+.contact h2{margin:0 0 28px;font-family:var(--serif);font-weight:600;font-size:clamp(34px,4.6vw,52px);line-height:1.3;color:#F6F4EF}
+.contact .ways{display:flex;flex-wrap:wrap;gap:14px 40px;padding-bottom:28px;border-bottom:1px solid #3A352D}
+.contact .ways a,.contact .ways span{font-family:var(--mono);font-size:15px;letter-spacing:.02em;color:#F6F4EF;transition:color .25s}
+.contact .ways a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.contact .ways i{font-style:normal;margin-right:10px;color:#8F887C}
+.contact .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;font-size:12px;color:#8F887C}
+.contact .foot a:hover{color:#F6F4EF}
 
-/* ============================================================
-   灯箱
-   ============================================================ */
+/* ---------- 灯箱 ---------- */
 .lightbox{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100%;height:100%;margin:0}
-.lightbox::backdrop{background:rgba(16,16,16,.94)}
-.lb-inner{position:relative;width:100%;height:100%;display:grid;place-items:center;padding:56px 72px 80px}
-.lb-inner img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:4px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-.lb-cap{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:#B9B5AE;font-size:13px}
-.lb-cap b{color:#F7F5F1;font-weight:500;margin-right:12px}
-.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#F7F5F1;background:rgba(255,255,255,.08);transition:background .25s}
+.lightbox::backdrop{background:rgba(16,14,11,.94)}
+.lb-inner{position:relative;width:100%;height:100%;display:grid;place-items:center;padding:56px 72px 84px}
+.lb-inner img{max-width:100%;max-height:100%;width:auto;height:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.lb-cap{position:absolute;left:0;right:0;bottom:18px;margin:0;text-align:center;color:#B9B3A8;font-size:13px}
+.lb-cap b{color:#F6F4EF;font-weight:500;margin-right:12px}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#F6F4EF;background:rgba(255,255,255,.08);transition:background .25s}
 .lb-btn:hover{background:rgba(255,255,255,.18)}
 .lb-prev{left:16px}.lb-next{right:16px}
-.lb-close{position:absolute;top:18px;right:18px;transform:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#F7F5F1;background:rgba(255,255,255,.08);font-size:22px;line-height:1;transition:background .25s}
+.lb-close{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#F6F4EF;background:rgba(255,255,255,.08);font-size:22px;line-height:1;transition:background .25s}
 .lb-close:hover{background:rgba(255,255,255,.18)}
-body.lb-open{overflow:hidden}
 html:has(.lightbox[open]){overflow:hidden}
 
-/* ============================================================
-   响应式
-   ============================================================ */
-@media (max-width:980px){
-  .hero .wrap{grid-template-columns:1fr;gap:48px}
-  .hero{min-height:auto;padding-top:calc(var(--nav-h) + 44px + 44px)}
-  .hero-visual{max-width:360px;justify-self:start;margin-bottom:36px}
-  .work,.account-grid,.footer-top{grid-template-columns:1fr}
-  .work{gap:36px;margin-bottom:72px}
-  .work.flip .work-media{order:0}
-  .account-grid .tall img{max-height:520px}
-  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .g-club{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .video-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .footer-top{gap:40px}
-  .contact{justify-self:stretch;min-width:0}
-  .nav-links{display:none}
-  section{scroll-margin-top:calc(var(--nav-h) + 44px)}
-  .mobile-nav{
-    display:flex;position:fixed;top:var(--nav-h);left:0;right:0;z-index:49;
-    height:44px;align-items:center;gap:4px;padding:0 16px;overflow-x:auto;
-    background:rgba(247,245,241,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line);scrollbar-width:none;
-  }
-  .mobile-nav::-webkit-scrollbar{display:none}
-  .mobile-nav a{flex:none;padding:10px 7px;font-size:12.5px;color:var(--ink-3);white-space:nowrap}
-  .mobile-nav a.is-active{color:var(--accent);font-weight:600}
+/* ---------- 响应式 ---------- */
+@media (min-width:1440px){
+  .side{left:calc(50% - 720px)}
+  main{margin-left:calc(50% - 440px)}
 }
-@media (max-width:640px){
-  body{font-size:16px}
-  .wrap{padding:0 20px}
-  section{padding-top:64px}
-  .hero{padding-top:calc(var(--nav-h) + 44px + 28px);padding-bottom:44px}
-  .hero h1{font-size:clamp(42px,12vw,52px)}
-  .hero .role{font-size:17px;margin-top:18px}
-  .hero .lead{margin-top:18px;font-size:15.5px}
-  .hero-actions{margin-top:30px;gap:10px}
-  .hero-actions .btn{height:44px;padding:0 18px;font-size:14px}
-  .hero-visual figcaption{margin-top:18px;font-size:11px}
-  .sec-head{grid-template-columns:auto 1fr;margin-bottom:28px}
+@media (max-width:1180px){
+  :root{--side:240px;--gutter:48px}
+  .work{grid-template-columns:300px minmax(0,1fr);gap:36px}
+  .media{grid-template-columns:200px minmax(0,1fr)}
+  .video-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1023px){
+  :root{--side:0px;--gutter:24px;--topbar:96px}
+  .side{display:none}
+  .topbar{display:block;position:sticky;top:0;z-index:40;background:rgba(246,244,239,.92);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--ink)}
+  .topbar .bar{display:flex;justify-content:space-between;align-items:center;padding:16px var(--gutter) 12px}
+  .topbar .brand{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--ink)}
+  .topbar .bar a:last-child{font-size:13px;font-weight:500;color:var(--ink)}
+  .topbar nav{display:flex;gap:18px;padding:0 var(--gutter) 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+  .topbar nav::-webkit-scrollbar{display:none}
+  .topbar nav a{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--ink-3);transition:color .25s}
+  .topbar nav a.is-active{color:var(--accent);font-weight:600}
+  main{padding-top:36px;max-width:none}
+  section{scroll-margin-top:calc(var(--topbar) + 16px)}
+  .hero{padding-bottom:40px}
+  .hero h1{font-size:clamp(56px,13vw,88px)}
+  .lead{font-size:17px;line-height:1.8}
+  .strip{display:flex;overflow-x:auto;gap:12px;padding-bottom:4px;scrollbar-width:none;scroll-snap-type:x mandatory;margin:0 calc(var(--gutter) * -1);padding-left:var(--gutter);padding-right:var(--gutter)}
+  .strip::-webkit-scrollbar{display:none}
+  .strip figure{flex:0 0 min(64%,260px);scroll-snap-align:start}
+  .strip figcaption{opacity:1;transform:none}
+  .stats{grid-template-columns:1fr 1fr;gap:18px 0}
+  .stats .num{font-size:42px}
+  .sec-head{grid-template-columns:auto auto 1fr;padding-bottom:24px}
+  .sec-head h2{font-size:32px}
   .sec-head .en{display:none}
-  .sec-head h2{font-size:25px}
-  .sec-intro{margin:-12px 0 32px}
-  .stats{grid-template-columns:1fr 1fr;margin-top:48px}
-  .stats > div{padding:18px 14px 4px 0}
-  .stats > div:nth-child(2n){border-right:0}
-  .stats > div:nth-child(3){padding-left:0}
-  .stats > div:nth-child(n+3){border-top:1px solid var(--line)}
-  .stats b{font-size:30px}
-  .stats span{font-size:12px}
-  .xp{grid-template-columns:1fr;gap:12px;padding:24px 0}
-  .metrics > div{padding:20px 18px}
-  .metrics .v{font-size:30px}
+  .xp{grid-template-columns:1px minmax(0,1fr);column-gap:20px;padding:22px 0 24px}
+  .xp .rule{grid-row:1/span 2}
+  .xp .when{grid-column:2;grid-row:1;padding-top:0;margin-bottom:10px}
+  .xp .body{grid-column:2;grid-row:2}
+  .work{grid-template-columns:1fr;gap:24px;padding:16px 0 36px}
+  .media{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .video-grid{grid-template-columns:1fr;gap:10px;margin-bottom:56px}
+  .video-card{flex-direction:row;align-items:stretch}
+  .video-card .thumb{width:118px;flex:none;aspect-ratio:auto}
+  .video-card .body{padding:10px 12px}
+  .video-card .ti{-webkit-line-clamp:2}
+  .video-card .foot{padding-top:6px}
+  .metrics{grid-template-columns:1fr 1fr}
   .metrics > div:nth-child(2n){border-right:0}
   .metrics > div:nth-child(n+3){border-top:1px solid var(--line)}
-  .facts{margin-top:24px;flex-wrap:wrap}
-  .facts li{padding-right:18px;margin-right:18px;margin-bottom:12px}
-  .facts b{font-size:30px}
-  .video-grid{grid-template-columns:1fr;gap:10px;margin-bottom:72px}
-  .video-card{flex-direction:row;align-items:stretch}
-  .video-card .thumb{width:126px;flex:none;aspect-ratio:1/1}
-  .video-card .body{padding:9px 12px;gap:2px}
-  .video-card .ti{font-size:13px;-webkit-line-clamp:2}
-  .video-card .foot{padding-top:6px}
-  .g4,.g3{grid-template-columns:1fr 1fr;gap:12px}
-  .g-club{grid-template-columns:1fr 1fr;gap:12px}
-  .stat-tile b{font-size:44px}
-  .sub-block + .sub-block{margin-top:52px}
-  .awards{grid-template-columns:1fr}
+  .metrics > div{padding:18px 16px 16px 0}
+  .account-grid{grid-template-columns:1fr}
+  .account-grid .tall img{max-height:520px}
   .push-grid{grid-template-columns:1fr}
   .push-grid .wide{grid-column:auto}
-  .lb-inner{padding:56px 8px 76px}
+  .g4,.g3{grid-template-columns:1fr 1fr;gap:10px}
+  .row{grid-template-columns:minmax(0,1fr);gap:6px;padding:16px 0}
+  .row .res{white-space:normal}
+  .contact{margin-top:56px;padding:48px var(--gutter) 32px}
+  .lb-inner{padding:56px 8px 80px}
   .lb-prev{left:6px}.lb-next{right:6px}
-  .footer{margin-top:72px}
-  .footer .wrap{padding-top:56px}
-  .footer h2{font-size:34px}
-  .footer-bottom{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:420px){
+  .media{grid-template-columns:1fr}
+  .shot.tall img{max-height:440px}
+  .mini-stats{flex-wrap:wrap;gap:14px 0}
+  .mini-stats > div{padding-right:22px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -350,329 +296,365 @@ html:has(.lightbox[open]){overflow:hidden}
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 @media print{
-  .nav,.hero-actions,.strip-hint,.to-top,.lightbox{display:none!important}
+  .side,.topbar,.hero-links,.lightbox{display:none!important}
   .reveal{opacity:1!important;transform:none!important}
-  body{background:#fff}
-  .footer{background:#fff;color:var(--ink-2);border-top:1px solid var(--ink)}
-  .footer h2,.footer .contact a,.footer .contact .k,.footer-bottom{color:var(--ink)}
+  main{margin:0;padding:0}
+  .contact{background:#fff;color:var(--ink-2);border-top:1px solid var(--ink)}
+  .contact h2,.contact .ways a,.contact .ways span{color:var(--ink)}
 }
 </style>
 </head>
 <body>
 
-<!-- ✏️ 联系方式：把下面三个值填上即可（留空则该行自动隐藏） -->
-<script>
-const CONTACT = { email: "", phone: "", wechat: "" };
-</script>
-
-<!-- ======================= 导航 ======================= -->
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">廖小榕 <span class="mono">Portfolio</span></a>
-    <nav class="nav-links" aria-label="页面导航">
-      <a href="#experience">经历</a>
-      <a href="#video">短视频</a>
-      <a href="#account">账号运营</a>
-      <a href="#design">设计</a>
-      <a href="#photo">摄影</a>
-      <a href="#marketing">营销</a>
-    </nav>
-    <a class="nav-cta" href="#contact">联系我</a>
+<!-- ======================= 左侧目录（桌面端） ======================= -->
+<aside class="side" aria-label="站点目录">
+  <div>
+    <div class="brand">廖小榕</div>
+    <div class="brand-en">LIAO XIAORONG
+PORTFOLIO · 2026</div>
   </div>
-  <nav class="mobile-nav" aria-label="页面导航">
-    <a href="#experience">经历</a>
-    <a href="#video">短视频</a>
-    <a href="#account">账号运营</a>
-    <a href="#design">海报设计</a>
-    <a href="#photo">摄影</a>
-    <a href="#marketing">营销宣传</a>
+  <nav>
+    <a href="#about"><i>01</i>关于</a>
+    <a href="#experience"><i>02</i>经历</a>
+    <a href="#video"><i>03</i>短视频</a>
+    <a href="#account"><i>04</i>账号运营</a>
+    <a href="#design"><i>05</i>海报设计</a>
+    <a href="#photo"><i>06</i>摄影</a>
+    <a href="#awards"><i>07</i>项目与荣誉</a>
+    <a href="#contact"><i>08</i>联系</a>
+  </nav>
+  <div class="spacer"></div>
+  <div class="side-contact">
+    <a href="mailto:614249502@qq.com">614249502@qq.com</a>
+    <a href="tel:+8618953342273">+86 189 5334 2273</a>
+  </div>
+</aside>
+
+<!-- ======================= 顶栏（平板 / 手机） ======================= -->
+<header class="topbar">
+  <div class="bar">
+    <a class="brand" href="#about">廖小榕</a>
+    <a href="#contact">联系</a>
+  </div>
+  <nav aria-label="站点目录">
+    <a href="#about">01 关于</a>
+    <a href="#experience">02 经历</a>
+    <a href="#video">03 短视频</a>
+    <a href="#account">04 账号运营</a>
+    <a href="#design">05 海报设计</a>
+    <a href="#photo">06 摄影</a>
+    <a href="#awards">07 项目与荣誉</a>
+    <a href="#contact">08 联系</a>
   </nav>
 </header>
 
 <main id="top">
 
-<!-- ======================= 首屏 ======================= -->
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow mono">Portfolio · 廖小榕</p>
-      <h1>廖小榕</h1>
-      <p class="role">短视频制作<i>·</i>账号运营<i>·</i>海报设计<i>·</i>摄影</p>
-      <p class="lead">中国海洋大学。曾在人民网、淄川融媒体中心实习，运营中国海洋大学官方微信公众号一年，账号入围中国大学官方微信号百强。从选题策划、文案撰写，到素材拍摄、后期剪辑与海报视觉，完整参与内容生产的每一个环节。</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#video">查看作品 <span class="arrow">↓</span></a>
-        <a class="btn btn-ghost" href="assets/廖小榕-作品集.pdf" target="_blank" rel="noopener">下载作品集 PDF <span class="arrow arrow-up">↗</span></a>
-      </div>
-    </div>
-    <figure class="hero-visual">
-      <div class="stack">
-        <img class="back" src="assets/poster-shudu-02.jpg" alt="人民网「数读中国」栏目海报">
-        <img class="front" src="assets/poster-shudu-01.jpg" alt="人民网「数读中国」栏目海报：夏粮稳产早稻丰收">
-      </div>
-      <figcaption class="mono">人民网 · 数读中国 · 海报设计</figcaption>
-    </figure>
+<!-- ======================= 01 关于 ======================= -->
+<section class="hero" id="about">
+  <p class="eyebrow reveal">新闻学本科 · 短视频 / 账号运营 / 海报设计</p>
+  <h1 class="reveal">廖小榕</h1>
+  <p class="lead reveal">中国海洋大学新闻学本科在读（2023 级，GPA 3.7/4）。先后在人民网经济民生编辑部、淄川区融媒体中心实习，做短视频与数据海报；在校担任新闻中心微信组负责人，运营学校官方微信公众号，发布推送 342 篇，关注数净增 12 万。能独立完成从选题、文案、拍摄剪辑到海报视觉的整条内容链路。</p>
+  <div class="hero-links reveal">
+    <a class="alink" href="#experience">查看经历</a>
+    <a class="alink" href="#video">查看作品</a>
+    <a class="alink quiet" href="assets/廖小榕-作品集.pdf" target="_blank" rel="noopener">下载作品集 PDF ↗</a>
+  </div>
 
-    <div class="stats" style="grid-column:1/-1">
-      <div><b>8w+</b><span>实习短视频全网点赞</span></div>
-      <div><b>Top 3</b><span>单条视频登上抖音热搜</span></div>
-      <div><b>1057.5w+</b><span>公众号运营期间阅读总量</span></div>
-      <div><b>34</b><span>独立制作的专题海报</span></div>
-    </div>
+  <div class="strip reveal">
+    <figure><button data-lb="poster-shudu-01.jpg" data-cap="人民网 · 数读中国"><img src="assets/poster-shudu-01.jpg" alt="人民网「数读中国」专题海报：夏粮稳产早稻丰收" width="232" height="328"><figcaption>数读中国 · 海报</figcaption></button></figure>
+    <figure><button data-lb="poster-shudu-03.jpg" data-cap="人民网 · 数读中国"><img src="assets/poster-shudu-03.jpg" alt="人民网「数读中国」专题海报" loading="lazy"><figcaption>数读中国 · 海报</figcaption></button></figure>
+    <figure><button data-lb="photo-03.jpg" data-cap="摄影 · 青岛"><img src="assets/photo-03.jpg" alt="青岛海滨灯塔" loading="lazy"><figcaption>摄影 · 青岛</figcaption></button></figure>
+    <figure><button data-lb="poster-club-07.jpg" data-cap="海大人文讲坛 · 讲座海报"><img src="assets/poster-club-07.jpg" alt="海大人文讲坛讲座海报：相信人，还是相信机器" loading="lazy"><figcaption>讲座海报</figcaption></button></figure>
+  </div>
+
+  <div class="stats reveal">
+    <div><span class="num">8w+</span><span>实习短视频全网点赞</span></div>
+    <div><span class="num">Top 3</span><span>单条视频登上抖音热搜</span></div>
+    <div><span class="num">342</span><span>运营期间发布推送</span></div>
+    <div><span class="num">34</span><span>独立制作的专题海报</span></div>
   </div>
 </section>
 
-<!-- ======================= 经历 ======================= -->
+<!-- ======================= 02 经历 ======================= -->
 <section id="experience">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">—</span><h2>经历</h2><span class="en">Experience</span></div>
+  <div class="sec-head reveal"><span class="idx">02</span><h2>经历</h2><span></span><span class="en">Experience</span></div>
 
-    <div class="xp reveal">
-      <div>
-        <h3>短视频制作 / 海报设计</h3>
-        <div class="where">人民网 · 实习</div>
-      </div>
-      <div>
-        <p>参与<span class="hl">「财米油盐」</span>栏目视频制作，梳理社会热点与政治、经济领域信息，协助完成<span class="hl">选题策划、文案撰写、素材拍摄与后期剪辑</span>。实习期间累计制作 <span class="hl">11 条</span>短视频，全网总点赞量 <span class="hl">8w+</span>，其中 1 条登上抖音热搜榜 <span class="hl">Top 3</span>。</p>
-        <p>参与<span class="hl">「数读中国」</span>栏目海报选题与制作，独立完成 5 期专题共 <span class="hl">34 幅</span>海报。</p>
-      </div>
-    </div>
+  <div class="group reveal">
+    <p class="group-label">实习经历</p>
 
-    <div class="xp reveal">
-      <div>
-        <h3>微信公众号运营</h3>
-        <div class="where">中国海洋大学官方微信公众号</div>
-        <div class="when">2023.10 — 2024.10</div>
+    <article class="xp">
+      <span class="rule" aria-hidden="true"></span>
+      <time class="when">2025.06 — 2025.09</time>
+      <div class="body">
+        <div class="title"><h3>人民网</h3><span class="role">经济民生编辑部 · 视频编辑实习生</span></div>
+        <p>「数读中国」栏目：参与海报选题与制作，独立完成 <b>5 期专题、共 34 幅</b>海报。</p>
+        <p>「财米油盐」栏目：协助选题策划、文案撰写、素材拍摄与后期剪辑，累计制作 <b>11 条</b>短视频，全网点赞 <b>8w+</b>，其中 1 条登上抖音热搜榜 <b>Top 3</b>。</p>
+        <p>播客：设计采访提纲、撰写播客文案、对接采访对象。</p>
+        <a class="more" href="#video">查看短视频作品 <span class="ar">↗</span></a>
       </div>
-      <div>
-        <p>负责账号的编辑、图片与文字内容，期间共发布推送 <span class="hl">342 篇</span>（原创 182 篇），总阅读量 <span class="hl">1057.5w+</span>，总分享 <span class="hl">34.8w+</span>，总关注人数 <span class="hl">454,682</span>。运营期间账号<span class="hl">入围中国大学官方微信号百强</span>。个人累计制作微信推送 58 篇。</p>
-      </div>
-    </div>
+    </article>
 
-    <div class="xp reveal">
-      <div>
-        <h3>短视频制作</h3>
-        <div class="where">淄川融媒体中心 · 实习</div>
+    <article class="xp">
+      <span class="rule" aria-hidden="true"></span>
+      <time class="when">2025.02 — 2025.03</time>
+      <div class="body">
+        <div class="title"><h3>淄川区融媒体中心</h3><span class="role">视频编辑实习生</span></div>
+        <p>参与「一座有故事的小城」新春特辑，共制作 <b>25 条</b>短视频，总浏览量 <b>25w+</b>，点赞量 <b>5k+</b>。</p>
+        <p>全程参与淄川区元宵节民宿扮玩活动直播，协调导播、主持人及现场各部门，全平台在线观看 <b>311 万次</b>。</p>
       </div>
-      <div>
-        <p>参与淄川融媒视频号内容制作，在<span class="hl">「淄川一座有故事的小城——新春特辑」</span>栏目共参与制作 <span class="hl">25 条</span>短视频，总浏览量 <span class="hl">25w+</span>，点赞量突破 <span class="hl">5k</span>。</p>
+    </article>
+  </div>
+
+  <div class="group reveal">
+    <p class="group-label">校园经历</p>
+
+    <article class="xp">
+      <span class="rule" aria-hidden="true"></span>
+      <time class="when">2023.09 — 2026.06</time>
+      <div class="body">
+        <div class="title"><h3>中国海洋大学新闻中心</h3><span class="role">微信组负责人</span></div>
+        <p>运营学校官方微信公众号与小红书，负责公众号后台管理、浏览数据分析与留言回复。期间发布推送 <b>342 篇</b>（原创 182 篇），微信关注人数净增 <b>12 万</b>，增长率 <b>35.9%</b>，入选「2023—2024 年度中国大学官微百强」。</p>
+        <p>平均每周策划并制作 2—3 篇原创文章，单篇最高阅读量 <b>5.6w+</b>；在校报发表新闻稿 6 篇。</p>
+        <a class="more" href="#account">查看运营作品 <span class="ar">↗</span></a>
       </div>
-    </div>
+    </article>
+
+    <article class="xp">
+      <span class="rule" aria-hidden="true"></span>
+      <time class="when">2024.09 — 2025.09</time>
+      <div class="body">
+        <div class="title"><h3>新闻传播 OUC 社团</h3><span class="role">学生记者</span></div>
+        <p>为「学人咖啡馆」讲座及节日活动设计海报、宣传单页 <b>10 余份</b>，熟练使用 Photoshop、Canva。</p>
+        <p>在社团公众号发表多篇深度报道，单篇最高阅读量 <b>1k+</b>。</p>
+        <a class="more" href="#design">查看海报作品 <span class="ar">↗</span></a>
+      </div>
+    </article>
+  </div>
+
+  <div class="group reveal">
+    <p class="group-label">教育</p>
+
+    <article class="xp">
+      <span class="rule" aria-hidden="true"></span>
+      <time class="when">2023.09 — 至今</time>
+      <div class="body">
+        <div class="title"><h3>中国海洋大学</h3><span class="role">新闻学 · 本科 · 985 工程</span></div>
+        <p>GPA <b>3.7/4</b>。获三等奖学金、创新创业奖学金；获评校级十佳学生记者、优秀团员、优秀志愿者。</p>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- ======================= 01 短视频 ======================= -->
+<!-- ======================= 03 短视频 ======================= -->
 <section id="video">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">01</span><h2>短视频制作</h2><span class="en">Short Video</span></div>
+  <div class="sec-head reveal"><span class="idx">03</span><h2>短视频</h2><span></span><span class="en">Short Video</span></div>
 
-    <div class="work reveal">
-      <div class="work-text">
-        <p class="work-tag">人民网 · 「财米油盐」栏目</p>
-        <h3>把政策与经济话题，讲成人人愿意看完的短视频</h3>
-        <p>从热点梳理、选题策划，到文案撰写、出镜拍摄与后期剪辑，全流程参与栏目内容生产。节选 5 条作品，点击可跳转抖音观看。</p>
-        <ul class="facts">
-          <li><b>11</b><span>条短视频</span></li>
-          <li><b>8w+</b><span>全网点赞</span></li>
-          <li><b>Top 3</b><span>抖音热搜</span></li>
-        </ul>
-      </div>
-      <div class="work-media">
-        <figure class="phone">
-          <img src="assets/video-renmin-top3.jpg" alt="登上抖音热搜榜第三名的视频截图" width="401" height="738">
-        </figure>
+  <div class="work reveal">
+    <div>
+      <p class="tag">人民网 · 「财米油盐」栏目</p>
+      <h3>把政策与经济话题，讲成人人愿意看完的短视频</h3>
+      <p>从热点梳理、选题策划，到文案撰写、出镜拍摄与后期剪辑，参与栏目内容生产的完整流程。下面节选 5 条作品，点击可跳转抖音观看。</p>
+      <div class="mini-stats">
+        <div><span class="num">11</span><span>条短视频</span></div>
+        <div><span class="num">8w+</span><span>全网点赞</span></div>
+        <div><span class="num">Top 3</span><span>抖音热搜</span></div>
       </div>
     </div>
-
-    <div class="video-grid reveal">
-      <a class="video-card" href="https://v.douyin.com/u7NRxW0fu-U/" target="_blank" rel="noopener" aria-label="第 33 集，在抖音观看">
-        <div class="thumb"><img src="assets/video-renmin-01.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="ep">第 33 集</span><span class="ti">“散装”江苏绿茵争霸，十三太保“相爱相杀”…</span><div class="foot"><span class="likes">♡ 2.9万</span><span class="go">抖音 ↗</span></div></div>
-      </a>
-      <a class="video-card" href="https://v.douyin.com/D3G960CTCkg/" target="_blank" rel="noopener" aria-label="第 35 集，在抖音观看">
-        <div class="thumb"><img src="assets/video-renmin-02.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="ep">第 35 集</span><span class="ti">废旧手机居然暗藏黄金！快来和 #财米油盐 一起看循…</span><div class="foot"><span class="likes">♡ 1.1万</span><span class="go">抖音 ↗</span></div></div>
-      </a>
-      <a class="video-card" href="https://v.douyin.com/scyA43sBiD8/" target="_blank" rel="noopener" aria-label="第 37 集，在抖音观看">
-        <div class="thumb"><img src="assets/video-renmin-03.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="ep">第 37 集</span><span class="ti">户外亲水、室内滑雪、夜市“逛吃”……这个夏天，你…</span><div class="foot"><span class="likes">♡ 4820</span><span class="go">抖音 ↗</span></div></div>
-      </a>
-      <a class="video-card" href="https://v.douyin.com/VosDBIi0eL8/" target="_blank" rel="noopener" aria-label="第 40 集，在抖音观看">
-        <div class="thumb"><img src="assets/video-renmin-04.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="ep">第 40 集</span><span class="ti">“反内卷”成热词，普通人如何理解它？#财米油盐 #…</span><div class="foot"><span class="likes">♡ 7747</span><span class="go">抖音 ↗</span></div></div>
-      </a>
-      <a class="video-card" href="https://v.douyin.com/1AAkNoZ2Bgg/" target="_blank" rel="noopener" aria-label="第 43 集，在抖音观看">
-        <div class="thumb"><img src="assets/video-renmin-05.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="ep">第 43 集</span><span class="ti">助力孤独症儿童早筛，帮助失语者“说话”，让瘫痪病…</span><div class="foot"><span class="likes">♡ 9709</span><span class="go">抖音 ↗</span></div></div>
-      </a>
+    <div class="media one">
+      <figure class="shot tall"><img src="assets/video-renmin-top3.jpg" alt="登上抖音热搜榜第三名的视频截图" width="401" height="738"></figure>
     </div>
+  </div>
 
-    <div class="work flip reveal">
-      <div class="work-text">
-        <p class="work-tag">淄川融媒体中心 · 视频号</p>
-        <h3>「淄川，一座有故事的小城」新春特辑</h3>
-        <p>围绕传统节日与地方年俗，持续产出系列内容，让一座小城的故事被更多人看见。</p>
-        <ul class="facts">
-          <li><b>25</b><span>条短视频</span></li>
-          <li><b>25w+</b><span>总浏览量</span></li>
-          <li><b>5k+</b><span>点赞量</span></li>
-        </ul>
+  <div class="video-grid reveal">
+    <a class="video-card" href="https://v.douyin.com/u7NRxW0fu-U/" target="_blank" rel="noopener" aria-label="第 33 集，在抖音观看">
+      <div class="thumb"><img src="assets/video-renmin-01.jpg" alt="" loading="lazy"></div>
+      <div class="body"><span class="ep">第 33 集</span><span class="ti">“散装”江苏绿茵争霸，十三太保“相爱相杀”…</span><div class="foot"><span>♡ 2.9万</span><span class="go">抖音 ↗</span></div></div>
+    </a>
+    <a class="video-card" href="https://v.douyin.com/D3G960CTCkg/" target="_blank" rel="noopener" aria-label="第 35 集，在抖音观看">
+      <div class="thumb"><img src="assets/video-renmin-02.jpg" alt="" loading="lazy"></div>
+      <div class="body"><span class="ep">第 35 集</span><span class="ti">废旧手机居然暗藏黄金！快来和 #财米油盐 一起看循…</span><div class="foot"><span>♡ 1.1万</span><span class="go">抖音 ↗</span></div></div>
+    </a>
+    <a class="video-card" href="https://v.douyin.com/scyA43sBiD8/" target="_blank" rel="noopener" aria-label="第 37 集，在抖音观看">
+      <div class="thumb"><img src="assets/video-renmin-03.jpg" alt="" loading="lazy"></div>
+      <div class="body"><span class="ep">第 37 集</span><span class="ti">户外亲水、室内滑雪、夜市“逛吃”……这个夏天，你…</span><div class="foot"><span>♡ 4820</span><span class="go">抖音 ↗</span></div></div>
+    </a>
+    <a class="video-card" href="https://v.douyin.com/VosDBIi0eL8/" target="_blank" rel="noopener" aria-label="第 40 集，在抖音观看">
+      <div class="thumb"><img src="assets/video-renmin-04.jpg" alt="" loading="lazy"></div>
+      <div class="body"><span class="ep">第 40 集</span><span class="ti">“反内卷”成热词，普通人如何理解它？#财米油盐 #…</span><div class="foot"><span>♡ 7747</span><span class="go">抖音 ↗</span></div></div>
+    </a>
+    <a class="video-card" href="https://v.douyin.com/1AAkNoZ2Bgg/" target="_blank" rel="noopener" aria-label="第 43 集，在抖音观看">
+      <div class="thumb"><img src="assets/video-renmin-05.jpg" alt="" loading="lazy"></div>
+      <div class="body"><span class="ep">第 43 集</span><span class="ti">助力孤独症儿童早筛，帮助失语者“说话”，让瘫痪病…</span><div class="foot"><span>♡ 9709</span><span class="go">抖音 ↗</span></div></div>
+    </a>
+  </div>
+
+  <div class="work reveal">
+    <div>
+      <p class="tag">淄川区融媒体中心 · 视频号</p>
+      <h3>「淄川，一座有故事的小城」新春特辑</h3>
+      <p>围绕传统节日与地方年俗持续产出系列内容，并全程参与淄川区元宵节民宿扮玩活动直播。</p>
+      <div class="mini-stats">
+        <div><span class="num">25</span><span>条短视频</span></div>
+        <div><span class="num">25w+</span><span>总浏览量</span></div>
+        <div><span class="num">311万</span><span>直播在线观看</span></div>
       </div>
-      <div class="work-media">
-        <div class="card account-head"><img src="assets/video-zichuan-account.jpg" alt="淄川融媒官方账号主页（淄博市淄川区融媒体中心）" loading="lazy"></div>
-      </div>
+    </div>
+    <div class="media one">
+      <figure class="shot"><img src="assets/video-zichuan-account.jpg" alt="淄川融媒官方账号主页（淄博市淄川区融媒体中心）" loading="lazy"></figure>
     </div>
   </div>
 </section>
 
-<!-- ======================= 02 账号运营 ======================= -->
+<!-- ======================= 04 账号运营 ======================= -->
 <section id="account">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">02</span><h2>账号运营</h2><span class="en">Account Operation</span></div>
-    <p class="sec-intro reveal">运营中国海洋大学官方微信公众号一年（2023.10 — 2024.10），负责选题、编辑、图片与文字。以下是平台运营数据。</p>
+  <div class="sec-head reveal"><span class="idx">04</span><h2>账号运营</h2><span></span><span class="en">Account Operation</span></div>
 
-    <p class="badge reveal">入围中国大学官方微信号百强</p>
+  <p class="badge reveal">入选「2023—2024 年度中国大学官微百强」</p>
 
-    <div class="metrics reveal">
-      <div><span class="k">01 · 粉丝总数</span><span class="v">454,682</span><span class="s">年增长 12,001 人</span></div>
-      <div><span class="k">02 · 阅读总量</span><span class="v">1057.5<small>w+</small></span><span class="s">单篇最高 10w+</span></div>
-      <div><span class="k">03 · 推送总数</span><span class="v">342</span><span class="s">其中原创 182 篇</span></div>
-      <div><span class="k">04 · 分享总量</span><span class="v">34.8<small>w+</small></span><span class="s">单篇最高 3w+</span></div>
+  <div class="metrics reveal">
+    <div><span class="num">12<small>万</small></span><span>微信关注人数净增</span></div>
+    <div><span class="num">35.9<small>%</small></span><span>关注人数增长率</span></div>
+    <div><span class="num">342</span><span>发布推送（原创 182 篇）</span></div>
+    <div><span class="num">1057.5<small>w+</small></span><span>运营期间阅读总量</span></div>
+  </div>
+
+  <div class="account-grid reveal">
+    <figure class="shot tall"><img src="assets/account-baiqiang.jpg" alt="2023—2024 年度中国大学官方微信号百强榜单，中国海洋大学在列" loading="lazy"></figure>
+    <div class="stack">
+      <figure class="shot"><img src="assets/account-ouc.jpg" alt="中国海洋大学微信公众号主页" loading="lazy"></figure>
+      <figure class="shot"><img src="assets/account-xwcb.jpg" alt="新闻传播 OUC 微信公众号主页" loading="lazy"></figure>
     </div>
+  </div>
 
-    <div class="account-grid reveal" style="margin-top:20px">
-      <div class="card tall"><img src="assets/account-baiqiang.jpg" alt="中国大学官方微信号百强榜单" loading="lazy"></div>
-      <div class="stack">
-        <div class="card"><img src="assets/account-ouc.jpg" alt="中国海洋大学微信公众号主页" loading="lazy"></div>
-        <div class="card"><img src="assets/account-xwcb.jpg" alt="新闻传播OUC 微信公众号主页" loading="lazy"></div>
-      </div>
-    </div>
-
-    <div class="sub-block reveal" style="margin-top:72px">
-      <div class="sub">
-        <h3>编辑 · 图片 · 文字</h3>
-        <p>累计制作微信推送 58 篇 · 部分节选</p>
-      </div>
-      <div class="push-grid">
-        <figure class="card"><img src="assets/push-08.jpg" alt="微信推送《爱如海大，百年好合！》标题栏，编辑署名廖小榕责任编辑" loading="lazy"></figure>
-        <figure class="card"><img src="assets/push-02.jpg" alt="微信推送《他们，温暖了海大园》标题栏" loading="lazy"></figure>
-        <figure class="card"><img src="assets/push-03.jpg" alt="微信推送《下一站，上岸海大！》标题栏" loading="lazy"></figure>
-        <figure class="card"><img src="assets/push-05.jpg" alt="微信推送《超燃！直击海大运动会开幕现场！》标题栏" loading="lazy"></figure>
-        <figure class="card"><img src="assets/push-04.jpg" alt="微信推送标题栏" loading="lazy"></figure>
-        <figure class="card"><img src="assets/push-06.jpg" alt="微信推送标题栏" loading="lazy"></figure>
-        <figure class="card wide"><img src="assets/push-07.jpg" alt="微信推送标题栏" loading="lazy"></figure>
-      </div>
+  <div class="sub-block reveal">
+    <p class="sub">微信推送 · 编辑作品节选</p>
+    <p class="sub-note">负责公众号日常内容的策划、编辑、图片与文字，累计制作微信推送 58 篇。</p>
+    <div class="push-grid">
+      <figure><img src="assets/push-08.jpg" alt="微信推送《爱如海大，百年好合！》标题栏，署名编辑廖小榕、责任编辑" loading="lazy"></figure>
+      <figure><img src="assets/push-02.jpg" alt="微信推送《他们，温暖了海大园》标题栏" loading="lazy"></figure>
+      <figure><img src="assets/push-03.jpg" alt="微信推送《下一站，上岸海大！》标题栏" loading="lazy"></figure>
+      <figure><img src="assets/push-05.jpg" alt="微信推送《超燃！直击海大运动会开幕现场！》标题栏" loading="lazy"></figure>
+      <figure><img src="assets/push-04.jpg" alt="微信推送标题栏" loading="lazy"></figure>
+      <figure><img src="assets/push-06.jpg" alt="微信推送标题栏" loading="lazy"></figure>
+      <figure class="wide"><img src="assets/push-07.jpg" alt="微信推送标题栏" loading="lazy"></figure>
     </div>
   </div>
 </section>
 
-<!-- ======================= 03 设计 ======================= -->
+<!-- ======================= 05 海报设计 ======================= -->
 <section id="design">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">03</span><h2>海报设计</h2><span class="en">Poster Design</span></div>
+  <div class="sec-head reveal"><span class="idx">05</span><h2>海报设计</h2><span></span><span class="en">Poster Design</span></div>
 
-    <div class="sub-block reveal">
-      <div class="sub">
-        <h3>「数读中国」专题海报 · 人民网实习</h3>
-        <p>参与栏目选题和制作，独立完成 5 期专题共 34 幅 · 点击查看大图</p>
-      </div>
-      <div class="gallery g4 ratio-poster">
-        <figure><button data-lb="poster-shudu-01.jpg" data-cap="数读中国 · 新春专题"><img src="assets/poster-shudu-01.jpg" alt="数读中国专题海报：新春" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-02.jpg" data-cap="数读中国 · 新春专题"><img src="assets/poster-shudu-02.jpg" alt="数读中国专题海报：新春" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-03.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-03.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-04.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-04.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-05.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-05.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-06.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-06.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-07.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-07.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-shudu-08.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-08.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
-      </div>
+  <div class="sub-block reveal">
+    <p class="sub">人民网 · 「数读中国」专题海报</p>
+    <p class="sub-note">独立完成 5 期专题、共 34 幅 · 节选 8 幅 · 点击查看大图</p>
+    <div class="gallery g4 ratio-poster">
+      <figure><button data-lb="poster-shudu-01.jpg" data-cap="数读中国 · 新春专题"><img src="assets/poster-shudu-01.jpg" alt="数读中国专题海报：夏粮稳产早稻丰收" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-02.jpg" data-cap="数读中国 · 新春专题"><img src="assets/poster-shudu-02.jpg" alt="数读中国专题海报：新春" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-03.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-03.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-04.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-04.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-05.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-05.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-06.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-06.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-07.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-07.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-shudu-08.jpg" data-cap="数读中国 · 经济数据"><img src="assets/poster-shudu-08.jpg" alt="数读中国专题海报：经济数据" loading="lazy"></button></figure>
     </div>
+  </div>
 
-    <div class="sub-block reveal">
-      <div class="sub">
-        <h3>学校社团海报与宣传页</h3>
-        <p>熟练使用 Photoshop、Canva，共制作 13 份 · 部分节选</p>
-      </div>
-      <div class="gallery g4 ratio-poster g-club">
-        <figure><button data-lb="poster-club-01.jpg" data-cap="社团海报 · 新春"><img src="assets/poster-club-01.jpg" alt="社团新春海报：乙巳蛇年" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-club-02.jpg" data-cap="社团海报 · 招新"><img src="assets/poster-club-02.jpg" alt="国学社招新海报" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-club-03.jpg" data-cap="社团海报"><img src="assets/poster-club-03.jpg" alt="社团海报" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-club-04.jpg" data-cap="社团海报"><img src="assets/poster-club-04.jpg" alt="社团海报" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-club-05.jpg" data-cap="社团海报"><img src="assets/poster-club-05.jpg" alt="社团海报" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-club-06.jpg" data-cap="社团宣传页"><img src="assets/poster-club-06.jpg" alt="社团宣传页" loading="lazy"></button></figure>
-        <figure><button data-lb="poster-club-07.jpg" data-cap="海大人文讲坛 · 讲座海报"><img src="assets/poster-club-07.jpg" alt="海大人文讲坛讲座海报：相信人，还是相信机器" loading="lazy"></button></figure>
-        <div class="stat-tile"><b class="num-font">13</b><span>份海报与宣传页<br>Photoshop · Canva</span></div>
-      </div>
+  <div class="sub-block reveal">
+    <p class="sub">校园活动 · 讲座与节日海报</p>
+    <p class="sub-note">新闻传播 OUC 社团 · 学人咖啡馆讲座及节假日海报 · 点击查看大图</p>
+    <div class="gallery g4 ratio-poster">
+      <figure><button data-lb="poster-club-07.jpg" data-cap="海大人文讲坛 · 讲座海报"><img src="assets/poster-club-07.jpg" alt="海大人文讲坛讲座海报：相信人，还是相信机器" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-club-02.jpg" data-cap="社团海报 · 招新"><img src="assets/poster-club-02.jpg" alt="国学社招新海报" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-club-01.jpg" data-cap="社团海报 · 新春"><img src="assets/poster-club-01.jpg" alt="社团新春海报：乙巳蛇年" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-club-03.jpg" data-cap="社团海报"><img src="assets/poster-club-03.jpg" alt="社团海报" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-club-04.jpg" data-cap="社团海报"><img src="assets/poster-club-04.jpg" alt="社团海报" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-club-05.jpg" data-cap="社团海报"><img src="assets/poster-club-05.jpg" alt="社团海报" loading="lazy"></button></figure>
+      <figure><button data-lb="poster-club-06.jpg" data-cap="社团宣传页"><img src="assets/poster-club-06.jpg" alt="社团宣传页" loading="lazy"></button></figure>
     </div>
   </div>
 </section>
 
-<!-- ======================= 04 摄影 ======================= -->
+<!-- ======================= 06 摄影 ======================= -->
 <section id="photo">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">04</span><h2>摄影</h2><span class="en">Photography</span></div>
-    <div class="gallery g3 ratio-photo reveal">
-      <figure><button data-lb="photo-01.jpg" data-cap="海边"><img src="assets/photo-01.jpg" alt="海边礁石与海鸥" loading="lazy"></button></figure>
-      <figure><button data-lb="photo-02.jpg" data-cap="仰拍"><img src="assets/photo-02.jpg" alt="仰拍树冠与蓝天" loading="lazy"></button></figure>
-      <figure><button data-lb="photo-03.jpg" data-cap="青岛"><img src="assets/photo-03.jpg" alt="青岛海滨灯塔" loading="lazy"></button></figure>
-      <figure><button data-lb="photo-04.jpg" data-cap="静物"><img src="assets/photo-04.jpg" alt="红色南天竹叶落在灰木板上" loading="lazy"></button></figure>
-      <figure><button data-lb="photo-05.jpg" data-cap="青岛"><img src="assets/photo-05.jpg" alt="青岛海岸建筑" loading="lazy"></button></figure>
-      <figure><button data-lb="photo-06.jpg" data-cap="光影"><img src="assets/photo-06.jpg" alt="摄影作品" loading="lazy"></button></figure>
+  <div class="sec-head reveal"><span class="idx">06</span><h2>摄影</h2><span></span><span class="en">Photography</span></div>
+  <p class="sub-note reveal">齐鲁壹点「寻找山东最美大学」获奖 · 点击查看大图</p>
+  <div class="gallery g3 ratio-photo reveal" style="padding-top:8px">
+    <figure><button data-lb="photo-01.jpg" data-cap="摄影 · 海边"><img src="assets/photo-01.jpg" alt="海边礁石与海鸥" loading="lazy"></button></figure>
+    <figure><button data-lb="photo-02.jpg" data-cap="摄影 · 仰拍"><img src="assets/photo-02.jpg" alt="仰拍树冠与蓝天" loading="lazy"></button></figure>
+    <figure><button data-lb="photo-03.jpg" data-cap="摄影 · 青岛"><img src="assets/photo-03.jpg" alt="青岛海滨灯塔" loading="lazy"></button></figure>
+    <figure><button data-lb="photo-04.jpg" data-cap="摄影 · 静物"><img src="assets/photo-04.jpg" alt="红色南天竹叶落在灰木板上" loading="lazy"></button></figure>
+    <figure><button data-lb="photo-05.jpg" data-cap="摄影 · 青岛"><img src="assets/photo-05.jpg" alt="青岛海岸建筑" loading="lazy"></button></figure>
+    <figure><button data-lb="photo-06.jpg" data-cap="摄影 · 光影"><img src="assets/photo-06.jpg" alt="摄影作品" loading="lazy"></button></figure>
+  </div>
+</section>
+
+<!-- ======================= 07 项目与荣誉 ======================= -->
+<section id="awards">
+  <div class="sec-head reveal"><span class="idx">07</span><h2>项目与荣誉</h2><span></span><span class="en">Projects &amp; Awards</span></div>
+  <div class="table reveal">
+    <div class="row">
+      <span class="cat">竞赛</span>
+      <span class="what">全国大学生海洋旅游创意设计大赛<small>旅游宣传微视频「未至青岛，不言见海」</small></span>
+      <span class="res"><span class="lv">国家级</span>二等奖 · <a href="https://weixin.qq.com/sph/AumZki2o5B" target="_blank" rel="noopener">观看作品 ↗</a></span>
+    </div>
+    <div class="row">
+      <span class="cat">竞赛</span>
+      <span class="what">全国大学生广告艺术大赛<small>品牌宣传作品「发现生活新『搭』案」</small></span>
+      <span class="res"><span class="lv prov">省级</span>二等奖 · <a href="https://pan.baidu.com/s/1LuLzBlDx_2mY88y29v3vDg?pwd=mitr" target="_blank" rel="noopener">查看作品 ↗</a></span>
+    </div>
+    <div class="row">
+      <span class="cat">竞赛</span>
+      <span class="what">2023 年大学生网络文化节<small>微电影「他说」</small></span>
+      <span class="res"><span class="lv prov">校级</span>优秀奖</span>
+    </div>
+    <div class="row">
+      <span class="cat">实践</span>
+      <span class="what">2024 年暑期「三下乡」<small>带领「探寻琉璃：助力颜神古镇振兴秘诀」实践团</small></span>
+      <span class="res"><span class="lv prov">校级</span>优秀实践团队</span>
+    </div>
+    <div class="row">
+      <span class="cat">科研</span>
+      <span class="what">2024、2025 年大学生创新创业训练计划（SRDP）<small>主持「数字技术赋能图书馆文化传播」「基于行为需求理论的地铁便民设施设计研究」</small></span>
+      <span class="res">均以校级优秀结项</span>
+    </div>
+    <div class="row">
+      <span class="cat">荣誉</span>
+      <span class="what">三等奖学金 · 创新创业奖学金 · 校级十佳学生记者 · 优秀团员 · 优秀志愿者</span>
+      <span class="res">中国海洋大学</span>
+    </div>
+    <div class="row">
+      <span class="cat">技能</span>
+      <span class="what">Photoshop · 剪映 · Canva · 秀米 · 135 编辑器 · Tableau · 花火数图 · SPSS · Office</span>
+      <span class="res">英语六级 · 普通话二甲</span>
+    </div>
+    <div class="row">
+      <span class="cat">爱好</span>
+      <span class="what">摄影 · 中国舞（十级）· 辩论（校新生辩论赛亚军）</span>
+      <span class="res">齐鲁壹点「寻找山东最美大学」获奖</span>
     </div>
   </div>
 </section>
 
-<!-- ======================= 05 营销 ======================= -->
-<section id="marketing">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="idx">05</span><h2>营销宣传</h2><span class="en">Marketing</span></div>
-    <div class="awards reveal">
-      <article class="award">
-        <img src="assets/marketing-haiyang.jpg" alt="全国大学生海洋旅游创意设计大赛参赛视频封面：未至青岛，不言见海" loading="lazy">
-        <div class="body">
-          <span class="lv">国家级 · 二等奖</span>
-          <h3>全国大学生海洋旅游创意设计大赛 · 视频赛道</h3>
-          <p>宣传作品「未至青岛，不言见海」</p>
-          <a class="lk" href="https://weixin.qq.com/sph/AumZki2o5B" target="_blank" rel="noopener">观看作品 <span class="go">↗</span></a>
-        </div>
-      </article>
-      <article class="award">
-        <img src="assets/marketing-sanfu.jpg" alt="全国大学生广告艺术大赛参赛作品：三福「发现生活新搭案」" loading="lazy">
-        <div class="body">
-          <span class="lv prov">省级 · 二等奖</span>
-          <h3>全国大学生广告艺术大赛 · 山东省</h3>
-          <p>品牌宣传作品「发现生活新『搭』案」</p>
-          <a class="lk" href="https://pan.baidu.com/s/1LuLzBlDx_2mY88y29v3vDg?pwd=mitr" target="_blank" rel="noopener">查看作品（提取码 mitr） <span class="go">↗</span></a>
-        </div>
-      </article>
-    </div>
+<!-- ======================= 08 联系 ======================= -->
+<footer class="contact" id="contact">
+  <p class="k reveal">08 · CONTACT</p>
+  <h2 class="reveal">有合适的机会，<br>欢迎联系我。</h2>
+  <div class="ways reveal">
+    <a href="mailto:614249502@qq.com"><i>Email</i>614249502@qq.com</a>
+    <a href="tel:+8618953342273"><i>Tel</i>+86 189 5334 2273</a>
+    <a href="assets/廖小榕-作品集.pdf" target="_blank" rel="noopener"><i>PDF</i>下载作品集 ↗</a>
+    <a href="#top"><i>Top</i>回到顶部 ↑</a>
   </div>
-</section>
+  <div class="foot">
+    <span>© 2026 廖小榕 · 个人主页</span>
+    <span>中国海洋大学 · 新闻学</span>
+  </div>
+</footer>
 
 </main>
 
-<!-- ======================= 页脚 / 联系 ======================= -->
-<footer class="footer" id="contact">
-  <div class="wrap">
-    <div class="footer-top">
-      <div class="reveal">
-        <img class="avatar" src="assets/avatar.jpg" alt="廖小榕的插画头像">
-        <h2>有合适的机会，<br>欢迎联系我。</h2>
-        <p class="say">简历与完整作品集可随时提供，期待进一步沟通。</p>
-      </div>
-      <div class="contact reveal">
-        <a data-contact="email" href="#"><span class="k">Email</span><span class="v"></span></a>
-        <a data-contact="phone" href="#"><span class="k">Tel</span><span class="v"></span></a>
-        <div class="item" data-contact="wechat"><span class="k">WeChat</span><span class="v"></span></div>
-        <a href="assets/廖小榕-作品集.pdf" target="_blank" rel="noopener"><span class="k">PDF</span><span>下载作品集 ↗</span></a>
-        <a href="#top"><span class="k">Top</span><span>回到顶部 ↑</span></a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 廖小榕 · 个人作品集</span>
-      <a class="to-top" href="#top">Back to top ↑</a>
-    </div>
-  </div>
-</footer>
 
 <!-- ======================= 灯箱 ======================= -->
 <dialog class="lightbox" id="lightbox" aria-label="图片查看器">
@@ -686,31 +668,18 @@ const CONTACT = { email: "", phone: "", wechat: "" };
 </dialog>
 
 <script>
-/* ---------- 联系方式渲染 ---------- */
+/* ---------- 目录：当前区块高亮 ---------- */
 (function(){
-  const map = { email: v => "mailto:" + v, phone: v => "tel:" + v.replace(/\s+/g,"") };
-  document.querySelectorAll("[data-contact]").forEach(el=>{
-    const key = el.dataset.contact, val = (CONTACT[key]||"").trim();
-    if(!val){ el.remove(); return; }
-    el.querySelector(".v").textContent = val;
-    if(map[key]) el.href = map[key](val);
-  });
-})();
-
-/* ---------- 导航：滚动状态 + 当前区块高亮 ---------- */
-(function(){
-  const nav = document.getElementById("nav");
-  const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 8);
-  onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
-
-  const links = [...document.querySelectorAll(".nav-links a, .mobile-nav a")];
+  const links = [...document.querySelectorAll(".side nav a, .topbar nav a")];
   const secs = links.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if(!("IntersectionObserver" in window)) return;
   const io = new IntersectionObserver(entries=>{
     entries.forEach(e=>{
       if(!e.isIntersecting) return;
-      links.forEach(a => a.classList.toggle("is-active", a.getAttribute("href") === "#" + e.target.id));
+      const id = "#" + e.target.id;
+      links.forEach(a => a.classList.toggle("is-active", a.getAttribute("href") === id));
     });
-  }, {rootMargin:"-40% 0px -55% 0px"});
+  }, {rootMargin:"-35% 0px -55% 0px"});
   secs.forEach(s => io.observe(s));
 })();
 
@@ -720,7 +689,7 @@ const CONTACT = { email: "", phone: "", wechat: "" };
   if(!("IntersectionObserver" in window)){ els.forEach(e=>e.classList.add("in")); return; }
   const io = new IntersectionObserver(entries=>{
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
-  }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+  }, {threshold:.08, rootMargin:"0px 0px -4% 0px"});
   els.forEach(e=>io.observe(e));
 })();
 
@@ -744,12 +713,11 @@ const CONTACT = { email: "", phone: "", wechat: "" };
   items.forEach((b,i)=> b.addEventListener("click", ()=>{
     opener = b; show(i);
     if(typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open","");
-    document.body.classList.add("lb-open");
   }));
   function close(){
     if(typeof dlg.close === "function") dlg.close(); else dlg.removeAttribute("open");
   }
-  dlg.addEventListener("close", ()=>{ document.body.classList.remove("lb-open"); if(opener) opener.focus(); });
+  dlg.addEventListener("close", ()=>{ if(opener) opener.focus(); });
   dlg.addEventListener("click", e=>{ if(e.target === dlg) close(); });
   document.getElementById("lb-close").addEventListener("click", close);
   document.getElementById("lb-prev").addEventListener("click", ()=>show(idx-1));
