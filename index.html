@@ -93,12 +93,6 @@ section{scroll-margin-top:24px}
 .hero h1{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(64px,9vw,120px);line-height:1.1;letter-spacing:-.02em;color:var(--ink)}
 .lead{margin:0;max-width:40em;font-size:19px;line-height:34px;color:var(--ink-2)}
 .hero-links{display:flex;flex-wrap:wrap;gap:28px;font-size:15px}
-.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-top:16px}
-.strip button{position:relative;aspect-ratio:232/328;overflow:hidden;background:var(--paper-2);cursor:zoom-in}
-.strip img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s}
-.strip button:hover img{transform:scale(1.04)}
-.strip figcaption{position:absolute;left:12px;bottom:12px;margin:0;padding:3px 8px;background:rgba(22,19,15,.72);color:#F6F4EF;font-family:var(--mono);font-size:11px;letter-spacing:.04em;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s var(--ease)}
-.strip button:hover figcaption{opacity:1;transform:none}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px}
 .stats > div{padding-right:24px}
 .stats .num{font-size:52px;line-height:1.05}
@@ -253,10 +247,6 @@ html:has(.lightbox[open]){overflow:hidden}
   .hero{padding-bottom:40px}
   .hero h1{font-size:clamp(56px,13vw,88px)}
   .lead{font-size:17px;line-height:1.8}
-  .strip{display:flex;overflow-x:auto;gap:12px;padding-bottom:4px;scrollbar-width:none;scroll-snap-type:x mandatory;margin:0 calc(var(--gutter) * -1);padding-left:var(--gutter);padding-right:var(--gutter)}
-  .strip::-webkit-scrollbar{display:none}
-  .strip figure{flex:0 0 min(64%,260px);scroll-snap-align:start}
-  .strip figcaption{opacity:1;transform:none}
   .stats{grid-template-columns:1fr 1fr;gap:18px 0}
   .stats .num{font-size:42px}
   .sec-head{grid-template-columns:auto auto 1fr;padding-bottom:24px}
@@ -365,13 +355,6 @@ PORTFOLIO · 2026</div>
     <a class="alink" href="#experience">查看经历</a>
     <a class="alink" href="#video">查看作品</a>
     <a class="alink quiet" href="assets/廖小榕-作品集.pdf" target="_blank" rel="noopener">下载作品集 PDF ↗</a>
-  </div>
-
-  <div class="strip reveal">
-    <figure><button data-lb="poster-shudu-01.jpg" data-cap="人民网 · 数读中国"><img src="assets/poster-shudu-01.jpg" alt="人民网「数读中国」专题海报：夏粮稳产早稻丰收" width="232" height="328"><figcaption>数读中国 · 海报</figcaption></button></figure>
-    <figure><button data-lb="poster-shudu-03.jpg" data-cap="人民网 · 数读中国"><img src="assets/poster-shudu-03.jpg" alt="人民网「数读中国」专题海报" loading="lazy"><figcaption>数读中国 · 海报</figcaption></button></figure>
-    <figure><button data-lb="photo-03.jpg" data-cap="摄影 · 青岛"><img src="assets/photo-03.jpg" alt="青岛海滨灯塔" loading="lazy"><figcaption>摄影 · 青岛</figcaption></button></figure>
-    <figure><button data-lb="poster-club-07.jpg" data-cap="海大人文讲坛 · 讲座海报"><img src="assets/poster-club-07.jpg" alt="海大人文讲坛讲座海报：相信人，还是相信机器" loading="lazy"><figcaption>讲座海报</figcaption></button></figure>
   </div>
 
   <div class="stats reveal">
