@@ -195,6 +195,11 @@ section{scroll-margin-top:24px}
 .row .res .lv.prov{background:var(--paper-2);color:var(--ink)}
 .row .res a{border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
 .row .res a:hover{color:var(--accent);border-color:var(--accent)}
+.award-media{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.award-media figure{margin:0}
+.award-media img{width:100%;aspect-ratio:2/1;object-fit:cover;transition:opacity .3s}
+.award-media a:hover img{opacity:.85}
+.award-media figcaption{margin-top:10px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--ink-3)}
 
 /* ---------- 联系区 ---------- */
 .contact{margin:72px calc(var(--gutter) * -1) 0;background:var(--ink);color:#B9B3A8;padding:64px var(--gutter) 40px}
@@ -280,6 +285,7 @@ html:has(.lightbox[open]){overflow:hidden}
   .g4,.g3{grid-template-columns:1fr 1fr;gap:10px}
   .row{grid-template-columns:minmax(0,1fr);gap:6px;padding:16px 0}
   .row .res{white-space:normal}
+  .award-media{grid-template-columns:1fr}
   .contact{margin-top:56px;padding:48px var(--gutter) 32px}
   .lb-inner{padding:56px 8px 80px}
   .lb-prev{left:6px}.lb-next{right:6px}
@@ -634,6 +640,10 @@ PORTFOLIO · 2026</div>
       <span class="what">摄影 · 中国舞（十级）· 辩论（校新生辩论赛亚军）</span>
       <span class="res">齐鲁壹点「寻找山东最美大学」获奖</span>
     </div>
+  </div>
+  <div class="award-media reveal">
+    <figure><a href="https://weixin.qq.com/sph/AumZki2o5B" target="_blank" rel="noopener"><img src="assets/marketing-haiyang.jpg" alt="全国大学生海洋旅游创意设计大赛参赛视频封面：未至青岛，不言见海" loading="lazy"></a><figcaption>「未至青岛，不言见海」· 旅游宣传微视频 · 国家级二等奖</figcaption></figure>
+    <figure><a href="https://pan.baidu.com/s/1LuLzBlDx_2mY88y29v3vDg?pwd=mitr" target="_blank" rel="noopener"><img src="assets/marketing-sanfu.jpg" alt="全国大学生广告艺术大赛参赛作品：三福「发现生活新搭案」" loading="lazy"></a><figcaption>「发现生活新『搭』案」· 品牌宣传 · 省级二等奖</figcaption></figure>
   </div>
 </section>
 
